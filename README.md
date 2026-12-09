@@ -82,10 +82,6 @@ This repo is a **Texas Hold'em cash game backend engine** for:
 
 ---
 
-  
----
-
-
 ---
 
 ## 📞 Contact / 联系方式
@@ -194,7 +190,6 @@ A: 【后端：C++，后台：Java ，数据库：MySQL，前端：Unity】
 
 **Q: 是否支持多币种 / 真实支付？**  
 A: 已集成代币系统，可替换为 USD、THB、VND 等真实支付通道。
-
 
 
 ---
