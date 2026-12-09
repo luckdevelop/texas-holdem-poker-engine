@@ -43,7 +43,11 @@ A scalable real-time poker cash game platform designed for multiplayer systems a
   - 通过 HTTP / WebSocket 提供统一 API，可为多平台提供游戏服务  
 - ✅ **可扩展性**  
   - 模块化设计，支持 SNG / MTT、短牌、AOF 等新玩法扩展
- 
+  - 
+> **⚠️ 免责声明 / Disclaimer**：  
+> 本项目严格用于 **游戏开发技术学习、状态机与比牌算法研究、以及本地单机/局域网娱乐测试**，不含任何真实货币支付通道、资金结算或商业运营模块，请勿用于任何违反当地法律法规的用途。  
+> *This repository is strictly for educational, software architecture research, and non-commercial local testing purposes only. It contains no real-money payment gateways or gambling services.* 
+
 ## 一、项目定位（Project Positioning）
 
 本仓库  是：  
