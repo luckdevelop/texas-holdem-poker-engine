@@ -97,7 +97,6 @@ This repo is a **Texas Hold'em cash game backend engine** for:
 - Player interaction  
 - Admin panel
 <img width="632" height="1068" alt="53bc86343070a0b0997731be95505f0f" src="https://github.com/user-attachments/assets/b2b5f4bf-59e3-484f-a0c0-043edfbc0fda" />
-<img width="610" height="1065" alt="eadef0a3b7d2f7fe0f09c88fd9677141" src="https://github.com/user-attachments/assets/375c8ed6-5ad3-4b78-8741-2c499a6562f9" />
 <img width="618" height="1057" alt="c427c766defea1fb5ebf7fa2991418ed" src="https://github.com/user-attachments/assets/a3eaf9b6-52ab-44bd-a212-87f5f1027f4f" />
 <img width="625" height="1091" alt="a6fb5dd4440f66ca8ea6152e890aae6c" src="https://github.com/user-attachments/assets/5622100b-0126-410f-bdc6-24056ff47ae1" />
 
