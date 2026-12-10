@@ -1,4 +1,4 @@
-# texas-holdem-poker-engine| 开源德州扑克现金桌游戏平台与多人实时对战引擎（支持房间管理、实时WebSocket通信、公平发牌算法与筹码结算）
+# texas-holdem-poker-engine| 德州扑克现金桌游戏平台与多人实时对战引擎（德州源码，支持房间管理、实时WebSocket通信、公平发牌算法与筹码结算）
 > 一个德州扑克现金桌平台系统的后端引擎，支持多桌现金游戏、代理模式，可接入 Web / H5 / APP / 小程序等多端。 
 A scalable real-time poker cash game platform designed for multiplayer systems and continuous gameplay.
 # Texas Hold'em Cash Game Tables |Texas Cash Game Platform|德州扑克现金桌平台|德州扑克现金桌
