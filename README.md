@@ -1,8 +1,8 @@
 <div align="center">
 
-# ♠️ H5 德州扑克常规桌与联机引擎 | H5 Texas Hold'em Ring Game Engine
+# ♠️ H5 德州扑克常规桌与德州现金桌源码|德州源码 | H5 Texas Hold'em Ring Game Engine
 
-**面向中文开发者的开源 H5 德州扑克常规桌（Ring Game）与实时联机对战引擎**  
+** H5 德州扑克常规桌（现金桌）与实时联机对战引擎**  
 *An open-source, mobile-first H5 Texas Hold'em ring-game engine featuring real-time WebSocket synchronization, dynamic seat management, and multi-way side-pot calculation.*
 
 [![GitHub Stars](https://img.shields.io/github/stars/luckdevelop/texas-holdem-poker-engine?style=for-the-badge&color=gold)](https://github.com/luckdevelop/texas-holdem-poker-engine/stargazers)
@@ -49,11 +49,11 @@
 
 ## 📸 界面预览 / UI Preview
 
-> *提示：请将下方占位图替换为你的 H5 常规桌大厅与竖屏牌桌实机截图（确保截图中不含有充值入口或联系方式）。*
-
-| H5 常规桌大厅 (Table Lobby) | 竖屏牌桌对局 (Ring Table Gameplay) | 摊牌结算与边池 (Showdown & Side-Pot) |
-| :---: | :---: | :---: |
-| ![Table Lobby](https://via.placeholder.com/300x540?text=H5+Table+Lobby) | ![Ring Table](https://via.placeholder.com/300x540?text=H5+Ring+Table+UI) | ![Showdown](https://via.placeholder.com/300x540?text=Showdown+%26+Pot+Split) |
+<img width="568" height="964" alt="005" src="https://github.com/user-attachments/assets/aa812166-0b4e-41dc-9483-08a22107698d" />
+<img width="576" height="972" alt="003" src="https://github.com/user-attachments/assets/e0e1deb2-027d-4f22-ac74-9bd7632b1b46" />
+<img width="592" height="958" alt="001" src="https://github.com/user-attachments/assets/e8ec5db5-8c83-4054-adce-57f6818257e1" />
+<img width="1216" height="2048" alt="图片信息 (9)" src="https://github.com/user-attachments/assets/a7f71e5d-991b-48d8-8a71-531d25691979" />
+<img width="613" height="1065" alt="QQ_1776682824602" src="https://github.com/user-attachments/assets/4fc7f855-0756-4d26-b871-8c2c477bc9bf" />
 
 ---
 
@@ -116,4 +116,8 @@ npm run dev
                                                    ┌─────────────────────────┐
                                                    │    Redis  &  Database   │
                                                    └─────────────────────────┘
+
+
+## 📄 开源协议 / License
+本项目基于 MIT License 开源，欢迎 Star ⭐、Fork 与技术交流。
 
