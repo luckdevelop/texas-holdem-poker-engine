@@ -100,19 +100,18 @@ This repo is a **Texas Hold'em cash game backend engine** for:
 - Cash table interface  
 - Player interaction  
 - Admin panel
-<img width="632" height="1068" alt="53bc86343070a0b0997731be95505f0f" src="https://github.com/user-attachments/assets/b2b5f4bf-59e3-484f-a0c0-043edfbc0fda" />
-<img width="618" height="1057" alt="c427c766defea1fb5ebf7fa2991418ed" src="https://github.com/user-attachments/assets/a3eaf9b6-52ab-44bd-a212-87f5f1027f4f" />
-<img width="625" height="1091" alt="a6fb5dd4440f66ca8ea6152e890aae6c" src="https://github.com/user-attachments/assets/5622100b-0126-410f-bdc6-24056ff47ae1" />
+<img width="592" height="958" alt="001" src="https://github.com/user-attachments/assets/5950c560-2fa1-4a8b-abee-a20650d2cb69" />
+
+<img width="572" height="962" alt="002" src="https://github.com/user-attachments/assets/5d0e0802-b08d-482f-a78a-7dfbb0e428f3" />
+<img width="603" height="1059" alt="QQ_1776682665449" src="https://github.com/user-attachments/assets/ddc43fc7-a107-4db5-8fca-a01922e37405" />
+
+<img width="568" height="964" alt="005" src="https://github.com/user-attachments/assets/df2eab55-3138-41d0-b619-a487fe9bc815" />
+<img width="613" height="1065" alt="QQ_1776682824602" src="https://github.com/user-attachments/assets/a80736cd-24c2-4b51-b40c-e8d02578c655" />
 
 
 
-<img width="616" height="1071" alt="QQ_1776682693032" src="https://github.com/user-attachments/assets/624967c2-4336-4655-ae1b-e56661deff1d" />
-<img width="615" height="1059" alt="QQ_1776682679531" src="https://github.com/user-attachments/assets/31818f75-4627-4cb6-91fe-791d9eccefb3" />
-<img width="603" height="1059" alt="QQ_1776682665449" src="https://github.com/user-attachments/assets/6e84697c-aa31-4c0a-8df2-5372137acd0f" />
-<img width="621" height="1047" alt="QQ_1776682652566" src="https://github.com/user-attachments/assets/3434263a-842a-4d13-b5b3-c810aa71fdd1" />
-<img width="613" height="1065" alt="QQ_1776682824602" src="https://github.com/user-attachments/assets/ef387434-c4b3-4dbd-a5d9-b2e36ed05c50" />
-<img width="610" height="1063" alt="QQ_1776682810176" src="https://github.com/user-attachments/assets/83afed71-ea38-4f39-9644-4021598eb428" />
-<img width="590" height="1062" alt="QQ_1776682720658" src="https://github.com/user-attachments/assets/ab265b19-fad1-4678-aa8a-e469d261dc29" />
+
+
 
 
 ## 📂 Repository Purpose / 仓库说明
