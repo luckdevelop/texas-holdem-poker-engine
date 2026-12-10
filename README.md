@@ -56,6 +56,13 @@
 <img width="613" height="1065" alt="QQ_1776682824602" src="https://github.com/user-attachments/assets/4fc7f855-0756-4d26-b871-8c2c477bc9bf" />
 
 ---
+## 🤝 沟通
+
+
+Telegram: @zengyue94 
+
+邮箱：zengyu072309@gmail.com
+
 
 ## 📂 目录结构 / Project Structure
 
